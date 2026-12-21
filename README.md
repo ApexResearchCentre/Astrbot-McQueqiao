@@ -1,6 +1,7 @@
 # Arc AstrBot McQueQiao
 
 <kbd>[<img title="Simplified Chinese" alt="China" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/1280px-Flag_of_the_People%27s_Republic_of_China.svg.png" width="22">](README.zh.md)</kbd>
+
 An AstrBot plugin designed to integrate with the **QueQiao (鵲橋)** Minecraft mod.
 
 ## Features
