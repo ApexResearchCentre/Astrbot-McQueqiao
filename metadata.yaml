@@ -1,0 +1,6 @@
+name: arc_astrbot_mcqueqiao
+desc: 適配鵲橋模組的 Astrbot 插件
+help: 這個插件是為了讓 Astrbot 與鵲橋模組進行互動而設計的。
+version: v2.0.0
+author: Apex Research Centre
+repo: https://github.com/ApexResearchCentre/Astrbot-McQueqiao
