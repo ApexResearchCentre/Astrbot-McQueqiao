@@ -28,5 +28,5 @@ See [LICENSE](LICENSE) for details.
 
 This project is based on the original MCQQ plugin created by @kterna.
 
-All credit for the original implementation goes to the original author. This project continues development with additional modifications and  improvements. Issues in this project should not be reported to the original repository, but rather to the repository for this project.
+All credit for the [original implementation](https://github.com/kterna/astrbot_plugin_mcqq) goes to the original author. This project continues development with additional modifications and  improvements. Issues in this project should not be reported to the original repository, but rather to the repository for this project.
 
