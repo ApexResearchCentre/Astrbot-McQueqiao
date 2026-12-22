@@ -259,9 +259,9 @@ class MessageHandler:
 
         # 构造进入/退出消息
         if event_name == getattr(server_class, "join", None):
-            message = f"{self.qq_message_prefix}  {player_name} 加入了游戏"
+            message = f"{self.qq_message_prefix}  😠 {player_name} 加入了游戏"
         elif event_name == getattr(server_class, "quit", None):
-            message = f"{self.qq_message_prefix}  {player_name} 离开了游戏"
+            message = f"{self.qq_message_prefix}  😡 {player_name} 离开了游戏"
         else:
             return False
 
